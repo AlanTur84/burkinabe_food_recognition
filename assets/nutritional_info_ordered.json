@@ -1,0 +1,287 @@
+[
+    {
+        "id": 1,
+        "dish_name": "alloco",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 243,
+            "protein_g": 1.3,
+            "fat_g": 12.0,
+            "carbohydrates_g": 34.0,
+            "sugars_g": 15.0,
+            "dietary_fiber_g": 3.4,
+            "sodium_mg": 10
+        },
+        "notes": "Alloco est constitué de bananes plantain frites (web ID 16). Valeurs basées sur la Table FAO pour banane plantain frite (243 kcal/100g, 1.3g protéines, 12g lipides)."
+    },
+    {
+        "id": 2,
+        "dish_name": "babenda",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 130,
+            "protein_g": 4.5,
+            "fat_g": 3.5,
+            "carbohydrates_g": 20.0,
+            "sugars_g": 1.0,
+            "dietary_fiber_g": 5.0,
+            "sodium_mg": 180
+        },
+        "notes": "Babenda est un ragoût de feuilles (oseille, amarante) avec riz et poudre d’arachide (web ID 15). Valeurs estimées à partir des données FAO pour les feuilles d’amarante (30 kcal/100g), riz cuit (130 kcal/100g), et arachides (15g pour 85 kcal)."
+    },
+    {
+        "id": 3,
+        "dish_name": "beignet",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 300,
+            "protein_g": 5.0,
+            "fat_g": 15.0,
+            "carbohydrates_g": 38.0,
+            "sugars_g": 5.0,
+            "dietary_fiber_g": 1.0,
+            "sodium_mg": 200
+        },
+        "notes": "Beignet est une pâte de haricot (niébé) frite, consommée comme encas au Burkina Faso. Valeurs estimées à partir de recettes traditionnelles de beignets de haricot."
+    },
+    {
+        "id": 4,
+        "dish_name": "benga",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 180,
+            "protein_g": 7.0,
+            "fat_g": 2.0,
+            "carbohydrates_g": 30.0,
+            "sugars_g": 0.5,
+            "dietary_fiber_g": 4.0,
+            "sodium_mg": 120
+        },
+        "notes": "Benga est un plat de haricots (niébé) souvent bouilli (web ID 0). Valeurs basées sur la Table FAO pour le niébé cuit (116 kcal/100g, 7.7g protéines, 1g lipides), ajustées avec des épices."
+    },
+    {
+        "id": 5,
+        "dish_name": "brochette",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 210,
+            "protein_g": 20.0,
+            "fat_g": 12.0,
+            "carbohydrates_g": 1.0,
+            "sugars_g": 0.0,
+            "dietary_fiber_g": 0.0,
+            "sodium_mg": 350
+        },
+        "notes": "Brochettes de viande (souvent bœuf ou mouton) grillées (web ID 9). Valeurs basées sur la Table FAO pour le bœuf grillé (210 kcal/100g, 20g protéines, 12g lipides)."
+    },
+    {
+        "id": 6,
+        "dish_name": "chenille",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 230,
+            "protein_g": 28.0,
+            "fat_g": 12.0,
+            "carbohydrates_g": 0.0,
+            "sugars_g": 0.0,
+            "dietary_fiber_g": 0.0,
+            "sodium_mg": 80
+        },
+        "notes": "Chenilles (souvent chenilles de karité) séchées ou grillées (web ID 22). Valeurs basées sur des études sur les insectes comestibles (FAO) : environ 230 kcal/100g, riches en protéines (28g)."
+    },
+    {
+        "id": 7,
+        "dish_name": "degue",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 140,
+            "protein_g": 3.5,
+            "fat_g": 2.5,
+            "carbohydrates_g": 26.0,
+            "sugars_g": 12.0,
+            "dietary_fiber_g": 1.0,
+            "sodium_mg": 60
+        },
+        "notes": "Degue est un dessert de yaourt avec des grains de mil (web ID 0). Valeurs estimées à partir de yaourt nature (60 kcal/100g) et mil cuit (80 kcal/100g), ajustées pour le sucre."
+    },
+    {
+        "id": 8,
+        "dish_name": "galette",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 150,
+            "protein_g": 3.5,
+            "fat_g": 1.5,
+            "carbohydrates_g": 30.0,
+            "sugars_g": 0.5,
+            "dietary_fiber_g": 2.5,
+            "sodium_mg": 20
+        },
+        "notes": "Galettes de mil ou sorgho (web ID 0). Valeurs basées sur la Table FAO pour le mil cuit (119 kcal/100g, 3.5g protéines, 1g lipides), ajustées pour une préparation sèche."
+    },
+    {
+        "id": 9,
+        "dish_name": "gapal",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 120,
+            "protein_g": 2.0,
+            "fat_g": 1.0,
+            "carbohydrates_g": 25.0,
+            "sugars_g": 0.5,
+            "dietary_fiber_g": 2.0,
+            "sodium_mg": 15
+        },
+        "notes": "Gapal est une boisson à base de farine de mil ou de sorgho et de lait, consommée froide. Valeurs estimées à partir de recettes de boissons lactées céréalières."
+    },
+    {
+        "id": 10,
+        "dish_name": "gonre",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 160,
+            "protein_g": 3.0,
+            "fat_g": 2.0,
+            "carbohydrates_g": 32.0,
+            "sugars_g": 1.0,
+            "dietary_fiber_g": 2.5,
+            "sodium_mg": 100
+        },
+        "notes": "Gonre est un plat à base de céréales (mil ou sorgho) avec une sauce légère (hypothèse). Valeurs estimées à partir de mil cuit et sauce tomate légère."
+    },
+    {
+        "id": 11,
+        "dish_name": "koom",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 40,
+            "protein_g": 0.5,
+            "fat_g": 0.1,
+            "carbohydrates_g": 10.0,
+            "sugars_g": 8.0,
+            "dietary_fiber_g": 0.5,
+            "sodium_mg": 5
+        },
+        "notes": "Koom (ou zoom-koom) est une boisson à base de mil et gingembre (web ID 0). Valeurs estimées à partir de boissons similaires (bissap, 40 kcal/100g), ajustées pour le mil."
+    },
+    {
+        "id": 12,
+        "dish_name": "mafe",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 220,
+            "protein_g": 8.0,
+            "fat_g": 14.0,
+            "carbohydrates_g": 12.0,
+            "sugars_g": 2.0,
+            "dietary_fiber_g": 2.0,
+            "sodium_mg": 300
+        },
+        "notes": "Mafe est un ragoût à base d’arachides, légumes, et viande (web ID 6). Valeurs basées sur Open Food Facts pour le mafe (220 kcal/100g, 8g protéines, 14g lipides)."
+    },
+    {
+        "id": 13,
+        "dish_name": "poulet",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 180,
+            "protein_g": 20.0,
+            "fat_g": 10.0,
+            "carbohydrates_g": 0.0,
+            "sugars_g": 0.0,
+            "dietary_fiber_g": 0.0,
+            "sodium_mg": 400
+        },
+        "notes": "Poulet (souvent poulet bicyclette) grillé (web ID 1). Valeurs basées sur la Table FAO pour poulet grillé (180 kcal/100g, 20g protéines, 10g lipides)."
+    },
+    {
+        "id": 14,
+        "dish_name": "riz_gras",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 190,
+            "protein_g": 4.0,
+            "fat_g": 7.0,
+            "carbohydrates_g": 28.0,
+            "sugars_g": 2.0,
+            "dietary_fiber_g": 1.5,
+            "sodium_mg": 250
+        },
+        "notes": "Riz gras est du riz cuit avec tomates, oignons, et viande (web ID 1). Valeurs basées sur Open Food Facts pour jollof rice (190 kcal/100g, 4g protéines, 7g lipides)."
+    },
+    {
+        "id": 15,
+        "dish_name": "riz_sauce",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 160,
+            "protein_g": 3.5,
+            "fat_g": 4.0,
+            "carbohydrates_g": 27.0,
+            "sugars_g": 2.0,
+            "dietary_fiber_g": 1.8,
+            "sodium_mg": 200
+        },
+        "notes": "Riz sauce est du riz avec une sauce à base de tomate ou arachide (web ID 5). Valeurs estimées à partir de riz cuit (130 kcal/100g) et sauce tomate légère."
+    },
+    {
+        "id": 16,
+        "dish_name": "souma",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 110,
+            "protein_g": 2.0,
+            "fat_g": 1.0,
+            "carbohydrates_g": 22.0,
+            "sugars_g": 1.0,
+            "dietary_fiber_g": 2.0,
+            "sodium_mg": 100
+        },
+        "notes": "Souma est une préparation à base de petit pois, bouillis ou cuits en sauce. Valeurs basées sur les petits pois cuits (FAO, 110 kcal/100g)."
+    },
+    {
+        "id": 17,
+        "dish_name": "soupe",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 80,
+            "protein_g": 3.0,
+            "fat_g": 1.5,
+            "carbohydrates_g": 14.0,
+            "sugars_g": 3.0,
+            "dietary_fiber_g": 2.5,
+            "sodium_mg": 250
+        },
+        "notes": "Soupe (souvent soupe pimentée au bœuf ou légumes) (web ID 9). Valeurs estimées à partir de soupe de légumes ouest-africaine (80 kcal/100g)."
+    },
+    {
+        "id": 18,
+        "dish_name": "to",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 120,
+            "protein_g": 2.5,
+            "fat_g": 0.5,
+            "carbohydrates_g": 27.0,
+            "sugars_g": 0.2,
+            "dietary_fiber_g": 1.8,
+            "sodium_mg": 10
+        },
+        "notes": "Tô est une pâte de mil, sorgho ou maïs (web ID 0). Valeurs basées sur la Table FAO pour le tô de mil (120 kcal/100g, 2.5g protéines, 0.5g lipides)."
+    },
+    {
+        "id": 19,
+        "dish_name": "zamnin",
+        "portion_size": "100g",
+        "nutrition": {
+            "calories_kcal": 150,
+            "protein_g": 3.0,
+            "fat_g": 2.0,
+            "carbohydrates_g": 30.0,
+            "sugars_g": 0.5,
+            "dietary_fiber_g": 2.0,
+            "sodium_mg": 50
+        },
+        "notes": "Zamnin est une céréale sauvage, identifiée comme Acacia macrostachya, utilisée en farine ou en bouillie. Valeurs estimées sur la base de céréales similaires."
+    }
+]

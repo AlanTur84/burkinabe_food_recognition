@@ -1,0 +1,16 @@
+def tflitePlugin = [
+    namespace: "com.tflite_flutter",
+    compileSdkVersion: 33,
+    minSdkVersion: 21,
+    targetSdkVersion: 33
+]
+
+android {
+    namespace tflitePlugin.namespace
+    compileSdkVersion tflitePlugin.compileSdkVersion
+
+    defaultConfig {
+        minSdkVersion tflitePlugin.minSdkVersion
+        targetSdkVersion tflitePlugin.targetSdkVersion
+    }
+} 

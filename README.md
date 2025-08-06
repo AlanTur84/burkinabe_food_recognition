@@ -50,8 +50,8 @@ The app recognizes 19 traditional Burkinabe dishes including:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/dumunia1.git
-   cd dumunia1
+   git clone https://github.com/AlanTur84/burkinabe_food_recognition.git
+   cd burkinabe_food_recognition
    ```
 
 2. **Install dependencies**
